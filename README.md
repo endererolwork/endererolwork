@@ -25,6 +25,12 @@ https://github.com/endererolwork/GeoSight
 
 <a href="https://github.com/endererolwork/GeoSight"><img src="images/geosight.jpg" width="640" alt="GeoSight in Play mode: the effect of adding one observation tower"></a>
 
+HSE Demo: VR nurse training for Meta Quest 3  
+Personal project. Blood collection from hand hygiene to lab dispatch: QR-scanning PDA, step-by-step task system with scoring, five random patients, English and Turkish.  
+`Unity 6` · `C#` · `URP` · `XR Interaction Toolkit` · `Hand tracking` · `Meta Quest 3`
+
+https://github.com/endererolwork/HSE-Demo
+
 *Videos of projects I developed at Etiqa and Reo-Tek (shared for portfolio purposes).*
 
 Virtual Reality Tank Demo
