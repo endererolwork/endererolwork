@@ -31,6 +31,14 @@ Personal project. Blood collection from hand hygiene to lab dispatch: QR-scannin
 
 https://github.com/endererolwork/HSE-Demo
 
+PrismFX Highlight: highlight and selection effects for Unity URP  
+Personal project. Open-source package built for XR training: outline, glow, hologram, see-through, focus and fingertip proximity effects from a single component, without touching the object's own materials.  
+`Unity 6` · `C#` · `URP` · `Render Graph` · `HLSL` · `XR`
+
+https://github.com/endererolwork/PrismVFX-Highlight
+
+<a href="https://github.com/endererolwork/PrismVFX-Highlight"><img src="images/prismfx.jpg" width="640" alt="PrismFX presets in Unity: outline with target reticle, dashed outline, hologram, subtle hover and see-through"></a>
+
 *Videos of projects I developed at Etiqa and Reo-Tek (shared for portfolio purposes).*
 
 Virtual Reality Tank Demo
