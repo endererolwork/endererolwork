@@ -17,6 +17,14 @@ M.S. in Computer Animation & Game Technologies (Hacettepe University).
 
 
 ## Selected projects
+GeoSight: observation post placement and least-visible routes on real terrain  
+Personal project. Decision-support tool on Cesium-streamed terrain near Ankara: Monte Carlo line-of-sight, tower placement optimisation and A* routing, with live what-if comparison.  
+`Unreal Engine 5.3` · `C++` · `Cesium for Unreal` · `Monte Carlo` · `A*`
+
+https://github.com/endererolwork/GeoSight
+
+<a href="https://github.com/endererolwork/GeoSight"><img src="images/geosight.jpg" width="640" alt="GeoSight in Play mode: the effect of adding one observation tower"></a>
+
 *Videos of projects I developed at Etiqa and Reo-Tek (shared for portfolio purposes).*
 
 Virtual Reality Tank Demo
