@@ -31,6 +31,8 @@ Personal project. Blood collection from hand hygiene to lab dispatch: QR-scannin
 
 https://github.com/endererolwork/HSE-Demo
 
+<a href="https://youtu.be/hC2u7AX988M"><img src="images/hse.jpg" width="640" alt="HSE Demo video on YouTube: applying the tourniquet in VR with hand tracking, guided by the task system"></a>
+
 PrismFX Highlight: highlight and selection effects for Unity URP  
 Personal project. Open-source package built for XR training: outline, glow, hologram, see-through, focus and fingertip proximity effects from a single component, without touching the object's own materials.  
 `Unity 6` · `C#` · `URP` · `Render Graph` · `HLSL` · `XR`
