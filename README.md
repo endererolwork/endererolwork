@@ -18,8 +18,8 @@ M.S. in Computer Animation & Game Technologies (Hacettepe University).
 
 ## Selected projects
 GeoSight: observation post placement and least-visible routes on real terrain  
-Personal project. Decision-support tool on Cesium-streamed terrain near Ankara: Monte Carlo line-of-sight, tower placement optimisation and A* routing, with live what-if comparison.  
-`Unreal Engine 5.3` · `C++` · `Cesium for Unreal` · `Monte Carlo` · `A*`
+Personal project. Decision-support tool on Cesium-streamed terrain near Ankara: Monte Carlo line-of-sight with Earth curvature and refraction, tower placement optimisation, A* routing, live what-if comparison and GeoJSON export. 63 automated tests.  
+`Unreal Engine 5.3` · `C++` · `Cesium for Unreal` · `Monte Carlo` · `A*` · `GeoJSON`
 
 https://github.com/endererolwork/GeoSight
 
@@ -34,7 +34,7 @@ https://github.com/endererolwork/HSE-Demo
 <a href="https://youtu.be/hC2u7AX988M"><img src="images/hse.jpg" width="640" alt="HSE Demo video on YouTube: applying the tourniquet in VR with hand tracking, guided by the task system"></a>
 
 PrismFX Highlight: highlight and selection effects for Unity URP  
-Personal project. Open-source package built for XR training: outline, glow, hologram, see-through, focus and fingertip proximity effects from a single component, without touching the object's own materials.  
+Personal project. Open-source package built for XR training: outline, glow, hologram, see-through, focus and fingertip proximity effects from a single component, without touching the object's own materials. v1.2.2 adds a calmer solid Objective preset and a runtime toggle for the target reticle.  
 `Unity 6` · `C#` · `URP` · `Render Graph` · `HLSL` · `XR`
 
 https://github.com/endererolwork/PrismVFX-Highlight
