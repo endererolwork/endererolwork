@@ -45,15 +45,15 @@ https://github.com/endererolwork/PrismVFX-Highlight
 
 Virtual Reality Tank Demo
 
-https://youtu.be/n0h9Q60FAW8
+<a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
 
 AR glass insulator with side camera
 
-https://youtu.be/uvzONMbaHPY
+<a href="https://youtu.be/uvzONMbaHPY"><img src="images/insulator.jpg" width="640" alt="AR app on a tablet: a distribution transformer placed outdoors with numbered parts and their descriptions"></a>
 
 Occupational safety and health and maintenance and repair work (VR)
 
-https://youtu.be/zcS49iedBuQ
+<a href="https://youtu.be/zcS49iedBuQ"><img src="images/safety.jpg" width="640" alt="VR maintenance training: painting a pylon leg with a highlighted roller and a step panel"></a>
 
 Geospatial API(GIS) and AR solutions
 Unity ARCore + Google Geospatial API. Underground utility networks visualized on site as 3D models anchored to real-world coordinates.
