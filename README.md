@@ -25,6 +25,14 @@ https://github.com/endererolwork/GeoSight
 
 <a href="https://github.com/endererolwork/GeoSight"><img src="images/geosight.jpg" width="640" alt="GeoSight in Play mode: the effect of adding one observation tower"></a>
 
+Vehicle Simulator: multiplayer tank combat  
+Personal project. Listen-server tank combat in UE 5.3 C++: driver and gunner seats via possession, raycast suspension physics, server-authoritative cannon with ballistics and ricochet, AI enemy tanks, procedural terrain, Niagara effects and automation tests.  
+`Unreal Engine 5.3` · `C++` · `Multiplayer` · `Vehicle physics` · `Niagara` · `Automation tests`
+
+https://github.com/endererolwork/Vehicle/tree/improvements
+
+<a href="https://github.com/endererolwork/Vehicle/tree/improvements"><img src="https://raw.githubusercontent.com/endererolwork/Vehicle/improvements/Docs/media/combat_hit_gunner_sight.jpg" width="320" alt="Vehicle Simulator: shell hitting an enemy tank, client gunner sight"></a> <a href="https://github.com/endererolwork/Vehicle/tree/improvements"><img src="https://raw.githubusercontent.com/endererolwork/Vehicle/improvements/Docs/media/mech_ramp.jpg" width="320" alt="Vehicle Simulator: tank climbing a ramp with track dust"></a>
+
 HSE Demo: VR nurse training for Meta Quest 3  
 Personal project. Blood collection from hand hygiene to lab dispatch: QR-scanning PDA, step-by-step task system with scoring, five random patients, English and Turkish.  
 `Unity 6` · `C#` · `URP` · `XR Interaction Toolkit` · `Hand tracking` · `Meta Quest 3`
