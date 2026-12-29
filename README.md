@@ -55,10 +55,6 @@ Live Maintenance System (AR)
 
 <a href="https://youtu.be/E2wm_RbON2o"><img src="https://img.youtube.com/vi/E2wm_RbON2o/maxresdefault.jpg" width="640" alt="Live Maintenance System video on YouTube: AR on a tablet detecting an outdoor electrical panel and its distance"></a>
 
-Virtual Reality Tank Demo
-
-<a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
-
 AR glass insulator with side camera
 
 <a href="https://youtu.be/uvzONMbaHPY"><img src="images/insulator.jpg" width="640" alt="AR app on a tablet: a distribution transformer placed outdoors with numbered parts and their descriptions"></a>
@@ -107,5 +103,6 @@ https://github.com/endererolwork/endererolwork/assets/112380859/e435e449-6a7c-46
 
 https://github.com/endererolwork/endererolwork/assets/112380859/f27a5644-53aa-4a0e-ad58-63ea1646a117
 
+Virtual Reality Tank Demo
 
-
+<a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
