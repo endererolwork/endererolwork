@@ -51,6 +51,10 @@ https://github.com/endererolwork/PrismVFX-Highlight
 
 *Videos of projects I developed at Etiqa and Reo-Tek (shared for portfolio purposes).*
 
+Live Maintenance System (AR)
+
+<a href="https://youtu.be/E2wm_RbON2o"><img src="https://img.youtube.com/vi/E2wm_RbON2o/maxresdefault.jpg" width="640" alt="Live Maintenance System video on YouTube: AR on a tablet detecting an outdoor electrical panel and its distance"></a>
+
 Virtual Reality Tank Demo
 
 <a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
