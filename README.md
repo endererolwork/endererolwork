@@ -68,6 +68,10 @@ Unity ARCore + Google Geospatial API. Underground utility networks visualized on
 
 https://github.com/user-attachments/assets/f0ff848f-e68b-4833-8f1e-b79e6a53d55f
 
+Virtual Reality Tank Demo
+
+<a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
+
 Kibris Barbarlik Müzesi
 Interactive museum applications.
 
@@ -102,7 +106,3 @@ https://github.com/endererolwork/endererolwork/assets/112380859/e435e449-6a7c-46
 
 
 https://github.com/endererolwork/endererolwork/assets/112380859/f27a5644-53aa-4a0e-ad58-63ea1646a117
-
-Virtual Reality Tank Demo
-
-<a href="https://youtu.be/n0h9Q60FAW8"><img src="images/tank.jpg" width="640" alt="VR tank maintenance demo: removing the tracks in a hangar, with a step panel and the trainee in the corner"></a>
